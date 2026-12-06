@@ -221,3 +221,30 @@ export default function App() {
         </NavigationContainer>
     );
 }
+
+
+/*
+============================================================
+HOW TO RUN THIS FILE (2.js - Bottom Tab Navigation)
+============================================================
+1. Create a blank Expo project (if not already created):
+   npx create-expo-app@latest mad-exam --template blank
+   cd mad-exam
+
+2. Install required packages:
+   npx expo install @react-navigation/native @react-navigation/bottom-tabs react-native-screens react-native-safe-area-context
+
+3. Setup (IMPORTANT - split this file into 3 files):
+   mkdir screens
+   - screens/AttendanceScreen.js  <- paste lines 1-104 (//AttendanceScreen.js)
+   - screens/ProfileScreen.js     <- paste lines 106-191 (//ProfileScreen.js)
+   - App.js                       <- paste lines 193-223 (//App.js)
+
+4. Start the app:
+   npx expo start -c
+
+5. Notes:
+   - Press 'a' for Android Emulator or scan the QR code with Expo Go.
+   - Do not paste all 3 sections into a single App.js (causes duplicate imports/exports).
+============================================================
+*/

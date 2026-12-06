@@ -286,3 +286,27 @@ const styles = StyleSheet.create({
         fontSize: 16,
     },
 });
+
+
+/*
+============================================================
+HOW TO RUN THIS FILE (9.js - Device Camera App)
+============================================================
+1. Create a blank Expo project (if not already created):
+   npx create-expo-app@latest mad-exam --template blank
+   cd mad-exam
+
+2. Install required packages:
+   npx expo install expo-camera
+
+3. Setup:
+   - Copy all code above into App.js
+
+4. Start the app:
+   npx expo start -c
+
+5. Notes:
+   - Run on a physical phone with Expo Go (or an emulator with camera enabled).
+   - Grant Camera permission when prompted.
+============================================================
+*/

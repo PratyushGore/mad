@@ -485,3 +485,26 @@ const styles = StyleSheet.create({
         marginTop: 10,
     },
 });
+
+
+/*
+============================================================
+HOW TO RUN THIS FILE (10.js - SQLite Student Course Manager)
+============================================================
+1. Create a blank Expo project (if not already created):
+   npx create-expo-app@latest mad-exam --template blank
+   cd mad-exam
+
+2. Install required packages:
+   npx expo install expo-sqlite
+
+3. Setup:
+   - Copy all code above into App.js
+
+4. Start the app:
+   npx expo start -c
+
+5. Notes:
+   - Run on Android Emulator or physical device with Expo Go (expo-sqlite & Alert.alert work natively on mobile).
+============================================================
+*/

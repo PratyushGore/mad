@@ -85,3 +85,27 @@ const styles = StyleSheet.create({
         marginBottom: 5,
     },
 });
+
+
+/*
+============================================================
+HOW TO RUN THIS FILE (7.js - REST API FlatList)
+============================================================
+1. Create a blank Expo project (if not already created):
+   npx create-expo-app@latest mad-exam --template blank
+   cd mad-exam
+
+2. Extra packages required:
+   None (uses built-in react, react-native & fetch)
+
+3. Setup:
+   - Copy all code above into App.js
+
+4. Start the app:
+   npx expo start -c
+
+5. Notes:
+   - Press 'a' for Android Emulator or scan the QR code with Expo Go.
+   - Internet connection is required to fetch posts from jsonplaceholder.typicode.com.
+============================================================
+*/

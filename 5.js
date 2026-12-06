@@ -172,3 +172,31 @@ export default function App() {
         </NavigationContainer>
     );
 }
+
+
+/*
+============================================================
+HOW TO RUN THIS FILE (5.js - 3-Tab App with Notice Board)
+============================================================
+1. Create a blank Expo project (if not already created):
+   npx create-expo-app@latest mad-exam --template blank
+   cd mad-exam
+
+2. Install required packages:
+   npx expo install @react-navigation/native @react-navigation/bottom-tabs react-native-screens react-native-safe-area-context @expo/vector-icons
+
+3. Setup (IMPORTANT - requires 4 files total, including screens from 2.js/3.js):
+   mkdir screens
+   - screens/NoticeScreen.js   <- paste lines 1-115 of this file (5.js)
+   - screens/ProfileScreen.js  <- paste lines 106-191 from 2.js
+   - screens/CourseScreen.js   <- paste lines 1-104 from 2.js (or copy 3.js)
+   - App.js                    <- paste lines 117-174 of this file (5.js)
+
+4. Start the app:
+   npx expo start -c
+
+5. Notes:
+   - Press 'a' for Android Emulator or scan the QR code with Expo Go.
+   - Internet connection is required to fetch notices from jsonplaceholder.typicode.com.
+============================================================
+*/
